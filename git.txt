@@ -1,0 +1,29 @@
+The Core Difference
+Merge
+    Creates a new "merge commit" that combines changes from two branches
+    Preserves the complete history of the project
+    Non-destructive operation (doesn't alter existing commits)
+    Shows the exact point where branches were integrated
+    When use;
+        Working on public/shared branches (like main or develop)
+        You want to preserve the exact history of your project
+        Multiple developers are working on the same branch
+        You need to track when and how branches were integrated
+Rebase
+    Rewrites commit history by moving or combining commits
+    Creates a linear project history by replaying commits on top of another branch
+    Can make the commit history cleaner and easier to follow
+    Changes commit hashes when rebasing
+    When use:
+        Working on a private feature branch
+        You want to keep your feature branch up-to-date with the main branch
+        You want a clean, linear project history
+        You need to clean up your commit history before merging
+
+Condition
+    Merge commits preserve the context of when and why branches were integrated
+    Rebase can make it harder to understand the project's history
+    During a complex rebase, it's easier to make mistakes that can be difficult to recover from
+    Merge conflicts must be resolved for each commit being rebased, which can be tedious
+    Only rebase commits that exist in your local repository and haven't been shared with others
+    Never rebase a public branch that others are working on
